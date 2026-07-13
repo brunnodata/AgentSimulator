@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Curriculum Vitae — Brunno Albuquerque</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap");
+
+      :root {
+        --ink: #1a1f2e;
+        --muted: #5a6478;
+        --line: #d8dee9;
+        --accent: #0f4c81;
+        --bg: #f7f8fb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        background:
+          radial-gradient(1200px 500px at 10% -10%, #e8eef6 0%, transparent 55%),
+          radial-gradient(900px 400px at 100% 0%, #edf3ea 0%, transparent 50%),
+          var(--bg);
+        font-family: "Source Sans 3", "Segoe UI", Helvetica, Arial, sans-serif;
+        line-height: 1.45;
+      }
+
+      .page {
+        width: min(820px, 100%);
+        margin: 2rem auto;
+        padding: 2.5rem 2.75rem;
+        background: #fff;
+        border: 1px solid var(--line);
+      }
+
+      header {
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 1.1rem;
+        margin-bottom: 1.4rem;
+      }
+
+      .eyebrow {
+        letter-spacing: 0.28em;
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: var(--accent);
+        margin: 0 0 0.55rem;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-family: "Libre Baskerville", Georgia, serif;
+        font-size: 2rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .subtitle {
+        margin: 0.55rem 0 0;
+        font-size: 0.98rem;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .location {
+        margin: 0.35rem 0 0;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      h2 {
+        margin: 1.45rem 0 0.65rem;
+        font-size: 0.78rem;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--accent);
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 0.35rem;
+      }
+
+      p {
+        margin: 0 0 0.65rem;
+      }
+
+      .job {
+        margin: 0 0 1.05rem;
+      }
+
+      .job-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem 0.75rem;
+        align-items: baseline;
+        margin-bottom: 0.15rem;
+      }
+
+      .dates {
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        min-width: 9.5rem;
+      }
+
+      .company {
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.02em;
+      }
+
+      .role {
+        margin: 0.1rem 0 0.35rem;
+        font-weight: 600;
+        color: var(--muted);
+      }
+
+      ul {
+        margin: 0.2rem 0 0;
+        padding-left: 1.15rem;
+      }
+
+      li {
+        margin: 0.18rem 0;
+      }
+
+      .edu-school {
+        font-weight: 700;
+        margin: 0;
+      }
+
+      @media print {
+        body {
+          background: #fff;
+        }
+
+        .page {
+          margin: 0;
+          border: none;
+          width: 100%;
+          padding: 0;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .page {
+          margin: 0;
+          padding: 1.4rem 1.1rem;
+          border: none;
+        }
+
+        h1 {
+          font-size: 1.55rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <p class="eyebrow">Curriculum Vitae</p>
+        <h1>Brunno Albuquerque</h1>
+        <p class="subtitle">
+          GenAI Software Engineer | Backend &amp; Data Engineer | AI-Powered Systems &amp; ETL
+          Pipelines
+        </p>
+        <p class="location">Based in Argentina (Remote)</p>
+      </header>
+
+      <section>
+        <h2>Profile</h2>
+        <p>
+          GenAI Software Engineer with a solid backend and data engineering background.
+          Experienced in building ETL pipelines, AI-powered services, and scalable backend systems
+          using Python and Java.
+        </p>
+        <p>
+          Hands-on experience developing Generative AI applications with LangChain, LangGraph, and
+          LLM integrations, exposing AI capabilities through production-ready APIs. Strong
+          experience in data processing and workflow orchestration with Apache Airflow.
+        </p>
+        <p>
+          Background in microservices and backend architecture, designing REST APIs with FastAPI and
+          Spring Boot, and working with PostgreSQL, Oracle, MongoDB, and SQL-based systems. Used to
+          Agile environments, clean code practices, and building reliable, maintainable systems.
+        </p>
+      </section>
+
+      <section>
+        <h2>Professional Experience</h2>
+
+        <article class="job">
+          <div class="job-meta">
+            <span class="dates">01/2026 – Present</span>
+            <span class="company">PLURALIT – Inclusive Technology</span>
+          </div>
+          <p class="role">GEN AI Software Engineer – Automation &amp; AI Specialist</p>
+          <ul>
+            <li>Development of Generative AI solutions using LangChain and LangGraph.</li>
+            <li>Design and implementation of AI-powered APIs using FastAPI.</li>
+            <li>Integration with PostgreSQL databases.</li>
+            <li>Development of LLM-based workflows for production environments.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-meta">
+            <span class="dates">07/2024 – 01/2026</span>
+            <span class="company">Technology &amp; Consulting</span>
+          </div>
+          <p class="role">Ingeniero de software</p>
+          <ul>
+            <li>Development of automation workflows using Apache Airflow.</li>
+            <li>Design and maintenance of ETL pipelines using Python and Java.</li>
+            <li>Work with enterprise databases such as Oracle and MongoDB.</li>
+            <li>Collaboration within Agile teams using Jira and Bitbucket.</li>
+            <li>Contribution to data processing and backend system reliability.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-meta">
+            <span class="dates">10/2022 – 07/2024</span>
+            <span class="company">Software</span>
+          </div>
+          <p class="role">Python &amp; Java Backend Developer</p>
+          <ul>
+            <li>Backend development using Java and Python.</li>
+            <li>Design and implementation of REST APIs with Spring Boot and FastAPI.</li>
+            <li>Development of microservices-based architectures.</li>
+            <li>Basic frontend collaboration using ReactJS, HTML, and CSS.</li>
+            <li>Unit testing, Git version control, and SQL database integration.</li>
+            <li>Troubleshooting and bug fixing in production systems.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-meta">
+            <span class="dates">01/2022 – 10/2022</span>
+            <span class="company">Autónomo</span>
+          </div>
+          <p class="role">Trainee Dev.</p>
+          <ul>
+            <li>
+              Development of responsive landing pages using HTML5, CSS, Bootstrap, and JavaScript.
+            </li>
+            <li>Integration of APIs and frontend functionality.</li>
+            <li>Development of educational desktop applications using C# and VB.NET.</li>
+            <li>Web scraping scripts developed in Python.</li>
+            <li>Creation, visualization, and management of SQL databases.</li>
+            <li>Development of a basic customer management system using Java and SQL.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-meta">
+            <span class="dates">11/2021 – 05/2022</span>
+            <span class="company">Entertainment &amp; Services</span>
+          </div>
+          <p class="role">Analista de Soporte Técnico</p>
+          <ul>
+            <li>Participation in new branch openings and technical projects.</li>
+            <li>Backup creation and maintenance of production servers.</li>
+            <li>Installation and maintenance of commercial and fiscal control systems.</li>
+            <li>Management of G Suite and Active Directory user accounts.</li>
+            <li>Maintenance and updating of IT equipment fleet.</li>
+            <li>Incident resolution through internal ticketing systems.</li>
+            <li>Installation and configuration of POS, validation, and redemption systems.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <p class="edu-school">Colegio Universitario IES</p>
+        <ul>
+          <li>Higher Professional Degree – Systems Analysis. (Jan 2021 – Mar 2024)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Additional Training</h2>
+        <ul>
+          <li>
+            Pluralit Genai Pathway: Professional Development Program (Generative AI Systems &amp;
+            LLM Application Development), Generative AI, LLMs, AI Integration in Backend Systems.
+            (May 2025 – Dec 2025)
+          </li>
+          <li>Python 3 – Advanced Level</li>
+          <li>FastAPI – The Complete Course (Beginner + Advanced)</li>
+          <li>Java Bootcamp – UTN</li>
+          <li>JavaScript – Coderhouse</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <ul>
+          <li>Generative AI &amp; LLM Integration (LangChain, LangGraph)</li>
+          <li>Backend Development: Python, Java, FastAPI, Spring Boot</li>
+          <li>ETL Pipelines &amp; Orchestration: Apache Airflow</li>
+          <li>Microservices &amp; RESTful APIs</li>
+          <li>Databases: PostgreSQL, Oracle, MongoDB, SQL</li>
+          <li>AI-Enabled APIs &amp; Data Ingestion Pipelines</li>
+          <li>Automation &amp; Workflow Orchestration</li>
+          <li>Software Architecture &amp; Integration Design</li>
+          <li>Agile / Scrum · SDLC</li>
+          <li>Unit Testing · Git · CI/CD</li>
+          <li>Frontend Basics: ReactJS, HTML, CSS</li>
+          <li>Tools: Jira, Bitbucket</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Languages</h2>
+        <ul>
+          <li>Spanish: Native</li>
+          <li>English: Full Professional Proficiency</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
